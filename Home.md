@@ -50,6 +50,7 @@
 * Request Type: POST
 * Response: Confirmation message
 - Accepts a numeric id, or a string name of the Pokemon
+- A Pokemon can only be marked as captured once. If a trainer attempts to mark a Pokemon captured again they will be given the date on which they originally marked it captured.
 
 # Pokemon Types
 * URL: api/types
